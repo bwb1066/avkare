@@ -1,9 +1,9 @@
 /**
- * Brand Concierge loader — lazy-mounts the shared AI concierge widget and
+ * Brand Chat loader — lazy-mounts the shared AI concierge widget and
  * exposes a nav trigger (sparkle) as the primary affordance.
  *
  * Config is author-controlled via page metadata, falling back to the shared
- * Brand Concierge Supabase project. The AvKARE experience is themed per its
+ * Brand Chat Supabase project. The AvKARE experience is themed per its
  * own `site_key`, so no production backend is touched:
  *   concierge-url   Supabase URL
  *   concierge-key   Supabase anon key
@@ -17,9 +17,9 @@ const SPARKLE_SVG = '<svg aria-hidden="true" focusable="false" viewBox="0 0 24 2
   + '<path d="M20 3v4"/><path d="M22 5h-4"/>'
   + '<path d="M4 17v2"/><path d="M5 18H3"/></svg>';
 
-const WIDGET_BASE = 'https://bwb1066.github.io/brand-concierge/widget/';
+const WIDGET_BASE = 'https://bwb1066.github.io/brand-chat/widget/';
 // Version query busts the browser/CDN module cache when the widget updates.
-const WIDGET_URL = `${WIDGET_BASE}brand-concierge.js?v=avkare1`;
+const WIDGET_URL = `${WIDGET_BASE}brand-chat.js?v=avkare1`;
 // eslint-disable-next-line max-len
 const DEFAULT_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImN5anF1d2hrbXp5ZWRrd3VhZmZjIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzUwNjY4MjcsImV4cCI6MjA5MDY0MjgyN30.GkMBLXBZr9u34m4uI6ZR-2ZniLZD3RkjropjQw058k4';
 const SUPABASE_URL = getMetadata('concierge-url') || 'https://cyjquwhkmzyedkwuaffc.supabase.co';
